@@ -1,0 +1,61 @@
+# Curated channel rules. These are SUMMARIES to check by hand, not verified policy.
+# match_domains: evidence on these domains counts as observed on this channel.
+- name: youtube_owned
+  match_domains: [youtube.com]
+  ownership: owned
+  formats: [how-to video, short explainer]
+  participation_rules:
+    - Publish on the product's own channel
+    - Follow YouTube's spam and deceptive-practices policy
+  base_effort: high
+  rules_risk: low
+
+- name: reddit_helpful_answers
+  match_domains: [reddit.com]
+  ownership: community
+  formats: [answer in existing thread]
+  participation_rules:
+    - Read each subreddit's rules before posting; many restrict self-promotion
+    - Disclose affiliation with the product
+    - "No link drops: answer the question in the thread first"
+  base_effort: medium
+  rules_risk: high
+
+- name: quora_helpful_answers
+  match_domains: [quora.com]
+  ownership: community
+  formats: [answer to existing question]
+  participation_rules:
+    - Answer the question fully before mentioning any product
+    - Disclose affiliation
+  base_effort: medium
+  rules_risk: medium
+
+- name: stackexchange_helpful_answers
+  match_domains: [stackexchange.com, stackoverflow.com]
+  ownership: community
+  formats: [answer to existing question]
+  participation_rules:
+    - Follow each site's self-promotion policy (strict on most sites)
+    - Disclose affiliation
+  base_effort: medium
+  rules_risk: high
+
+- name: hacker_news_discussion
+  match_domains: [news.ycombinator.com]
+  ownership: community
+  formats: [substantive comment in existing thread]
+  participation_rules:
+    - Read the HN guidelines; no self-promotion, no requests for upvotes
+    - Contribute only where a substantive comment adds something
+  base_effort: medium
+  rules_risk: high
+
+- name: owned_blog_seo
+  match_domains: []  # never observed in third-party evidence, so it is reported as not observed
+  ownership: owned
+  formats: [how-to article, FAQ]
+  participation_rules:
+    - Publish on the product's own site
+  base_effort: medium
+  rules_risk: low

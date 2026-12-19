@@ -1,0 +1,87 @@
+{
+  "product_id": "gimp",
+  "name": "GIMP (GNU Image Manipulation Program)",
+  "website_url": "https://www.gimp.org/",
+  "fetched_at": "2026-12-06T20:03:54.532756Z",
+  "positioning": {
+    "value": "The Free \u0026 Open Source Image Editor: a cross-platform image editor for GNU/Linux, macOS, Windows and more, aimed at graphic designers, photographers, illustrators, and scientists.",
+    "source_url": "https://www.gimp.org/",
+    "confidence": "fact"
+  },
+  "pricing": [
+    {
+      "value": "Free software: free to use, and its source code can be changed and distributed.",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "No paid tiers or licensing fees are mentioned on the page.",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "hypothesis"
+    }
+  ],
+  "features": [
+    {
+      "value": "High quality photo manipulation, including retouching, restoring, and creative composites",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Original artwork creation tools for artists",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Graphic design elements: icons, UI component art, and mockups",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Framework for scripted image manipulation with multi-language support (C, C++, Python, Scheme, and more)",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Color management features for high-fidelity color reproduction across digital and printed media",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Works in desktop publishing workflows alongside free software such as Scribus and Inkscape",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Extensibility through many customization options, 3rd party plugins, and community-created plug-ins and scripts",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Cross-platform availability (GNU/Linux, macOS, Windows and more)",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    },
+    {
+      "value": "Actively maintained: version 3.2.8 is the current release, with recent development updates on the Shape Tool and GUI testing",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "fact"
+    }
+  ],
+  "pain_points": [
+    {
+      "value": "The page does not state any pain points or limitations.",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "hypothesis"
+    },
+    {
+      "value": "Customization through plugins and scripting may require technical skill or a learning curve for some users.",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "hypothesis"
+    },
+    {
+      "value": "Best used with other tools (Scribus, Inkscape) for desktop publishing, which suggests GIMP alone does not cover the whole workflow.",
+      "source_url": "https://www.gimp.org/",
+      "confidence": "hypothesis"
+    }
+  ]
+}

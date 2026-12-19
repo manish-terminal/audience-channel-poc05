@@ -1,0 +1,32 @@
+# Rule-based phrase patterns (case-insensitive regex). Edit by hand; keep them simple and auditable.
+pain:
+  - "struggl(e|ing) (with|to)"
+  - "\\b(can't|cannot|unable to)\\b"
+  - "frustrat"
+  - "waste(s|d)? (of )?(time|money)"
+  - "too (expensive|complicated|slow|hard)"
+  - "hard to (learn|use|figure)"
+  - "(confus|overwhelm)(ed|ing)"
+troubleshooting:
+  - "not working"
+  - "\\berror\\b"
+  - "crash"
+  - "how (do|can) i fix"
+  - "\\bbug(s)?\\b"
+learning:
+  - "how (do|to)\\b"
+  - "beginner"
+  - "tutorial"
+  - "\\btips\\b"
+  - "\\bguide\\b"
+comparison:
+  - "\\bvs\\.?\\b"
+  - "alternatives? to"
+  - "better than"
+  - "which (one|app|tool)"
+purchase:
+  - "worth (it|paying)"
+  - "subscription"
+  - "\\bprice\\b"
+  - "free trial"
+  - "\\bpaid\\b"

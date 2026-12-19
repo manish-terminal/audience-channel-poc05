@@ -1,0 +1,13 @@
+{
+  "product_id": "gimp",
+  "profile_path": "poc01/gimp.product_profile.json",
+  "overrides": {
+    "category": "image editor",
+    "use_cases": ["edit and retouch photos", "create digital artwork", "design icons and mockups"],
+    "customer_problems": ["hard to learn", "missing features compared to paid editors"],
+    "excluded_terms": ["gimp mask", "gimp suit"]
+  },
+  "market": {"country": "IN", "language": "en"},
+  "marketing_goal": "grow organic adoption among hobby photographers and designers",
+  "source_urls": []
+}
